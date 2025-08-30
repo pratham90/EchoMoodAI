@@ -1,0 +1,10 @@
+streamlit
+transformers
+torch
+scikit-learn
+Pillow
+spacy
+keybert
+matplotlib
+plotly
+requests
